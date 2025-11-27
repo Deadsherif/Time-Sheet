@@ -1,0 +1,55 @@
+{
+  "query": "SELECT \n  u.name, u.email, u.role,\n  e.id as engineer_id, e.employeeCode, e.department,\n  (SELECT COUNT(*) FROM timesheets WHERE engineerId = e.id) as timesheet_count\nFROM users u\nLEFT JOIN engineers e ON e.userId = u.id\nWHERE u.email = 'eng.kshawky@gmail.com'",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 34YJJwM3fUS42q8.c1521ab0e8f7 --database 4QY5CBeBrRUahWS6uKf9qv --execute SELECT \n  u.name, u.email, u.role,\n  e.id as engineer_id, e.employeeCode, e.department,\n  (SELECT COUNT(*) FROM timesheets WHERE engineerId = e.id) as timesheet_count\nFROM users u\nLEFT JOIN engineers e ON e.userId = u.id\nWHERE u.email = 'eng.kshawky@gmail.com'",
+  "rows": [
+    {
+      "name": "Kamal Shawky",
+      "email": "eng.kshawky@gmail.com",
+      "role": "admin",
+      "engineer_id": "30001",
+      "employeeCode": "ENG001",
+      "department": "Structural",
+      "timesheet_count": "1"
+    },
+    {
+      "name": "Kamal Shawky",
+      "email": "eng.kshawky@gmail.com",
+      "role": "admin",
+      "engineer_id": "60001",
+      "employeeCode": "TEST-ENG-1764155302314",
+      "department": "Structural",
+      "timesheet_count": "0"
+    },
+    {
+      "name": "Kamal Shawky",
+      "email": "eng.kshawky@gmail.com",
+      "role": "admin",
+      "engineer_id": "60002",
+      "employeeCode": "UPDATE-TEST-1764155302549",
+      "department": "Mechanical",
+      "timesheet_count": "0"
+    },
+    {
+      "name": "Kamal Shawky",
+      "email": "eng.kshawky@gmail.com",
+      "role": "admin",
+      "engineer_id": "120002",
+      "employeeCode": "TEST-ENG-1764173422466",
+      "department": "Structural",
+      "timesheet_count": "0"
+    },
+    {
+      "name": "Kamal Shawky",
+      "email": "eng.kshawky@gmail.com",
+      "role": "admin",
+      "engineer_id": "120003",
+      "employeeCode": "UPDATE-TEST-1764173422694",
+      "department": "Mechanical",
+      "timesheet_count": "0"
+    }
+  ],
+  "messages": [],
+  "stdout": "name\temail\trole\tengineer_id\temployeeCode\tdepartment\ttimesheet_count\nKamal Shawky\teng.kshawky@gmail.com\tadmin\t30001\tENG001\tStructural\t1\nKamal Shawky\teng.kshawky@gmail.com\tadmin\t60001\tTEST-ENG-1764155302314\tStructural\t0\nKamal Shawky\teng.kshawky@gmail.com\tadmin\t60002\tUPDATE-TEST-1764155302549\tMechanical\t0\nKamal Shawky\teng.kshawky@gmail.com\tadmin\t120002\tTEST-ENG-1764173422466\tStructural\t0\nKamal Shawky\teng.kshawky@gmail.com\tadmin\t120003\tUPDATE-TEST-1764173422694\tMechanical\t0\n",
+  "stderr": "",
+  "execution_time_ms": 1684
+}

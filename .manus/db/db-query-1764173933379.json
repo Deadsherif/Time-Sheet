@@ -1,0 +1,110 @@
+{
+  "query": "SELECT \n  e.id, e.employeeCode, e.department, e.position,\n  u.name, u.email,\n  (SELECT COUNT(*) FROM timesheets WHERE engineerId = e.id) as timesheet_count,\n  (SELECT COUNT(*) FROM timesheetEntries te JOIN timesheets t ON te.timesheetId = t.id WHERE t.engineerId = e.id) as entry_count\nFROM engineers e\nJOIN users u ON e.userId = u.id\nORDER BY e.id",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 34YJJwM3fUS42q8.c1521ab0e8f7 --database 4QY5CBeBrRUahWS6uKf9qv --execute SELECT \n  e.id, e.employeeCode, e.department, e.position,\n  u.name, u.email,\n  (SELECT COUNT(*) FROM timesheets WHERE engineerId = e.id) as timesheet_count,\n  (SELECT COUNT(*) FROM timesheetEntries te JOIN timesheets t ON te.timesheetId = t.id WHERE t.engineerId = e.id) as entry_count\nFROM engineers e\nJOIN users u ON e.userId = u.id\nORDER BY e.id",
+  "rows": [
+    {
+      "id": "30001",
+      "employeeCode": "ENG001",
+      "department": "Structural",
+      "position": "Team Leader",
+      "name": "Kamal Shawky",
+      "email": "eng.kshawky@gmail.com",
+      "timesheet_count": "1",
+      "entry_count": "1"
+    },
+    {
+      "id": "60001",
+      "employeeCode": "TEST-ENG-1764155302314",
+      "department": "Structural",
+      "position": "Junior",
+      "name": "Kamal Shawky",
+      "email": "eng.kshawky@gmail.com",
+      "timesheet_count": "0",
+      "entry_count": "0"
+    },
+    {
+      "id": "60002",
+      "employeeCode": "UPDATE-TEST-1764155302549",
+      "department": "Mechanical",
+      "position": "Senior",
+      "name": "Kamal Shawky",
+      "email": "eng.kshawky@gmail.com",
+      "timesheet_count": "0",
+      "entry_count": "0"
+    },
+    {
+      "id": "90001",
+      "employeeCode": "ENG-361102",
+      "department": "Structural",
+      "position": "Team Leader",
+      "name": "Lisa Chen",
+      "email": "lisa.chen@company.com",
+      "timesheet_count": "4",
+      "entry_count": "49"
+    },
+    {
+      "id": "90002",
+      "employeeCode": "ENG-361103",
+      "department": "Civil",
+      "position": "Junior",
+      "name": "Omar Khalil",
+      "email": "omar.khalil@company.com",
+      "timesheet_count": "4",
+      "entry_count": "49"
+    },
+    {
+      "id": "90003",
+      "employeeCode": "ENG-361104",
+      "department": "Structural",
+      "position": "Team Leader",
+      "name": "Emma Wilson",
+      "email": "emma.wilson@company.com",
+      "timesheet_count": "4",
+      "entry_count": "46"
+    },
+    {
+      "id": "90004",
+      "employeeCode": "ENG-361105",
+      "department": "Architectural",
+      "position": "Senior",
+      "name": "Youssef Ibrahim",
+      "email": "youssef.ibrahim@company.com",
+      "timesheet_count": "4",
+      "entry_count": "52"
+    },
+    {
+      "id": "90005",
+      "employeeCode": "ENG-361106",
+      "department": "Electrical",
+      "position": "Team Leader",
+      "name": "Maria Garcia",
+      "email": "maria.garcia@company.com",
+      "timesheet_count": "4",
+      "entry_count": "49"
+    },
+    {
+      "id": "120002",
+      "employeeCode": "TEST-ENG-1764173422466",
+      "department": "Structural",
+      "position": "Junior",
+      "name": "Kamal Shawky",
+      "email": "eng.kshawky@gmail.com",
+      "timesheet_count": "0",
+      "entry_count": "0"
+    },
+    {
+      "id": "120003",
+      "employeeCode": "UPDATE-TEST-1764173422694",
+      "department": "Mechanical",
+      "position": "Senior",
+      "name": "Kamal Shawky",
+      "email": "eng.kshawky@gmail.com",
+      "timesheet_count": "0",
+      "entry_count": "0"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\temployeeCode\tdepartment\tposition\tname\temail\ttimesheet_count\tentry_count\n30001\tENG001\tStructural\tTeam Leader\tKamal Shawky\teng.kshawky@gmail.com\t1\t1\n60001\tTEST-ENG-1764155302314\tStructural\tJunior\tKamal Shawky\teng.kshawky@gmail.com\t0\t0\n60002\tUPDATE-TEST-1764155302549\tMechanical\tSenior\tKamal Shawky\teng.kshawky@gmail.com\t0\t0\n90001\tENG-361102\tStructural\tTeam Leader\tLisa Chen\tlisa.chen@company.com\t4\t49\n90002\tENG-361103\tCivil\tJunior\tOmar Khalil\tomar.khalil@company.com\t4\t49\n90003\tENG-361104\tStructural\tTeam Leader\tEmma Wilson\temma.wilson@company.com\t4\t46\n90004\tENG-361105\tArchitectural\tSenior\tYoussef Ibrahim\tyoussef.ibrahim@company.com\t4\t52\n90005\tENG-361106\tElectrical\tTeam Leader\tMaria Garcia\tmaria.garcia@company.com\t4\t49\n120002\tTEST-ENG-1764173422466\tStructural\tJunior\tKamal Shawky\teng.kshawky@gmail.com\t0\t0\n120003\tUPDATE-TEST-1764173422694\tMechanical\tSenior\tKamal Shawky\teng.kshawky@gmail.com\t0\t0\n",
+  "stderr": "",
+  "execution_time_ms": 1612
+}

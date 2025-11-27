@@ -1,0 +1,15 @@
+{
+  "query": "SELECT \n  (SELECT COUNT(*) FROM projects WHERE budgetedHours IS NOT NULL) as projects_with_budget,\n  (SELECT COUNT(*) FROM projectTaskBudgets) as task_budgets_count,\n  (SELECT SUM(budgetedHours) FROM projects WHERE budgetedHours IS NOT NULL) as total_budgeted_hours",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 34YJJwM3fUS42q8.c1521ab0e8f7 --database 4QY5CBeBrRUahWS6uKf9qv --execute SELECT \n  (SELECT COUNT(*) FROM projects WHERE budgetedHours IS NOT NULL) as projects_with_budget,\n  (SELECT COUNT(*) FROM projectTaskBudgets) as task_budgets_count,\n  (SELECT SUM(budgetedHours) FROM projects WHERE budgetedHours IS NOT NULL) as total_budgeted_hours",
+  "rows": [
+    {
+      "projects_with_budget": "10",
+      "task_budgets_count": "135",
+      "total_budgeted_hours": "738"
+    }
+  ],
+  "messages": [],
+  "stdout": "projects_with_budget\ttask_budgets_count\ttotal_budgeted_hours\n10\t135\t738\n",
+  "stderr": "",
+  "execution_time_ms": 1650
+}

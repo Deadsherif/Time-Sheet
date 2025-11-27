@@ -1,0 +1,17 @@
+{
+  "query": "SELECT \n  (SELECT COUNT(*) FROM projects) as project_count,\n  (SELECT COUNT(*) FROM timesheets) as timesheet_count,\n  (SELECT COUNT(*) FROM timesheetEntries) as entry_count,\n  (SELECT COUNT(*) FROM projectAssignments) as assignment_count,\n  (SELECT COUNT(*) FROM engineers) as engineer_count;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 34YJJwM3fUS42q8.c1521ab0e8f7 --database 4QY5CBeBrRUahWS6uKf9qv --execute SELECT \n  (SELECT COUNT(*) FROM projects) as project_count,\n  (SELECT COUNT(*) FROM timesheets) as timesheet_count,\n  (SELECT COUNT(*) FROM timesheetEntries) as entry_count,\n  (SELECT COUNT(*) FROM projectAssignments) as assignment_count,\n  (SELECT COUNT(*) FROM engineers) as engineer_count;",
+  "rows": [
+    {
+      "project_count": "11",
+      "timesheet_count": "35",
+      "entry_count": "689",
+      "assignment_count": "54",
+      "engineer_count": "14"
+    }
+  ],
+  "messages": [],
+  "stdout": "project_count\ttimesheet_count\tentry_count\tassignment_count\tengineer_count\n11\t35\t689\t54\t14\n",
+  "stderr": "",
+  "execution_time_ms": 1627
+}

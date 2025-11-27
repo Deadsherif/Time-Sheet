@@ -1,0 +1,13 @@
+{
+  "query": "SELECT COUNT(*) as timesheet_count FROM timesheets",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 34YJJwM3fUS42q8.c1521ab0e8f7 --database 4QY5CBeBrRUahWS6uKf9qv --execute SELECT COUNT(*) as timesheet_count FROM timesheets",
+  "rows": [
+    {
+      "timesheet_count": "5"
+    }
+  ],
+  "messages": [],
+  "stdout": "timesheet_count\n5\n",
+  "stderr": "",
+  "execution_time_ms": 1528
+}

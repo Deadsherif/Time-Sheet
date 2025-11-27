@@ -1,0 +1,1 @@
+ALTER TABLE `engineers` MODIFY COLUMN `position` enum('Junior','Senior','Junior Engineer','Engineer','Senior Engineer','Team Leader','Senior Architect','Architect','Design Engineer','Technician','Site Engineer','Project Manager','Assistant PM','Coordinator','Document Controller','Senior DC','DC Coordinator') NOT NULL;

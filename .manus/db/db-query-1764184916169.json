@@ -1,0 +1,9 @@
+{
+  "query": "INSERT INTO tasks (taskName, taskCode, category, taskType, description, isActive) VALUES ('Break', 'BRK-001', 'Leave', 'Non-Billable', 'Rest break during working hours', 1)",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 34YJJwM3fUS42q8.c1521ab0e8f7 --database 4QY5CBeBrRUahWS6uKf9qv --execute INSERT INTO tasks (taskName, taskCode, category, taskType, description, isActive) VALUES ('Break', 'BRK-001', 'Leave', 'Non-Billable', 'Rest break during working hours', 1)",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1589
+}

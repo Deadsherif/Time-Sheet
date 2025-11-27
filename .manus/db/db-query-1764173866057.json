@@ -1,0 +1,16 @@
+{
+  "query": "SELECT \n  (SELECT COUNT(*) FROM engineers) as engineers_count,\n  (SELECT COUNT(*) FROM timesheets) as timesheets_count,\n  (SELECT COUNT(*) FROM timesheetEntries) as entries_count,\n  (SELECT SUM(totalHours) FROM timesheets) as total_hours",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 34YJJwM3fUS42q8.c1521ab0e8f7 --database 4QY5CBeBrRUahWS6uKf9qv --execute SELECT \n  (SELECT COUNT(*) FROM engineers) as engineers_count,\n  (SELECT COUNT(*) FROM timesheets) as timesheets_count,\n  (SELECT COUNT(*) FROM timesheetEntries) as entries_count,\n  (SELECT SUM(totalHours) FROM timesheets) as total_hours",
+  "rows": [
+    {
+      "engineers_count": "14",
+      "timesheets_count": "25",
+      "entries_count": "249",
+      "total_hours": "826"
+    }
+  ],
+  "messages": [],
+  "stdout": "engineers_count\ttimesheets_count\tentries_count\ttotal_hours\n14\t25\t249\t826\n",
+  "stderr": "",
+  "execution_time_ms": 1620
+}

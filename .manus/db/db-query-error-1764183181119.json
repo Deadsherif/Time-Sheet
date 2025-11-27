@@ -1,0 +1,8 @@
+{
+  "query": "SELECT \n  (SELECT COUNT(*) FROM projects) as project_count,\n  (SELECT COUNT(*) FROM timesheets) as timesheet_count,\n  (SELECT COUNT(*) FROM timesheet_entries) as entry_count,\n  (SELECT COUNT(*) FROM project_assignments) as assignment_count,\n  (SELECT COUNT(*) FROM engineers) as engineer_count;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 34YJJwM3fUS42q8.c1521ab0e8f7 --database 4QY5CBeBrRUahWS6uKf9qv --execute SELECT \n  (SELECT COUNT(*) FROM projects) as project_count,\n  (SELECT COUNT(*) FROM timesheets) as timesheet_count,\n  (SELECT COUNT(*) FROM timesheet_entries) as entry_count,\n  (SELECT COUNT(*) FROM project_assignments) as assignment_count,\n  (SELECT COUNT(*) FROM engineers) as engineer_count;",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1146 (42S02) at line 1: Table '4qy5cbebrruahws6ukf9qv.timesheet_entries' doesn't exist"
+  ]
+}
